@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Bluetooth Headphones",
+    "price": 79.99,
+    "category": "Electronics",
+    "stock": 45,
+    "description": "High-quality wireless headphones with noise cancellation",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "Stainless Steel Water Bottle",
+    "price": 24.99,
+    "category": "Home & Kitchen",
+    "stock": 120,
+    "description": "Insulated water bottle keeps drinks cold for 24 hours",
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "name": "Yoga Mat Premium",
+    "price": 39.99,
+    "category": "Sports",
+    "stock": 78,
+    "description": "Non-slip yoga mat with extra cushioning",
+    "status": "active"
+  },
+  {
+    "id": 4,
+    "name": "LED Desk Lamp",
+    "price": 34.99,
+    "category": "Home & Office",
+    "stock": 65,
+    "description": "Adjustable LED lamp with USB charging port",
+    "status": "active"
+  },
+  {
+    "id": 5,
+    "name": "Running Shoes",
+    "price": 89.99,
+    "category": "Sports",
+    "stock": 32,
+    "description": "Lightweight running shoes with excellent support",
+    "status": "active"
+  },
+  {
+    "id": 6,
+    "name": "Coffee Maker",
+    "price": 129.99,
+    "category": "Home & Kitchen",
+    "stock": 28,
+    "description": "Programmable coffee maker with thermal carafe",
+    "status": "active"
+  },
+  {
+    "id": 7,
+    "name": "Wireless Mouse",
+    "price": 29.99,
+    "category": "Electronics",
+    "stock": 150,
+    "description": "Ergonomic wireless mouse with precision tracking",
+    "status": "active"
+  },
+  {
+    "id": 8,
+    "name": "Backpack 30L",
+    "price": 59.99,
+    "category": "Bags",
+    "stock": 42,
+    "description": "Durable backpack with laptop compartment",
+    "status": "active"
+  },
+  {
+    "id": 9,
+    "name": "Sunglasses Polarized",
+    "price": 49.99,
+    "category": "Accessories",
+    "stock": 88,
+    "description": "UV protection polarized sunglasses",
+    "status": "active"
+  },
+  {
+    "id": 10,
+    "name": "Phone Case",
+    "price": 19.99,
+    "category": "Electronics",
+    "stock": 200,
+    "description": "Protective phone case with shock absorption",
+    "status": "active"
+  },
+  {
+    "id": 11,
+    "name": "Portable Charger 20000mAh",
+    "price": 44.99,
+    "category": "Electronics",
+    "stock": 95,
+    "description": "High-capacity portable charger with fast charging",
+    "status": "active"
+  },
+  {
+    "id": 12,
+    "name": "Kitchen Knife Set",
+    "price": 79.99,
+    "category": "Home & Kitchen",
+    "stock": 38,
+    "description": "Professional 8-piece knife set with wooden block",
+    "status": "active"
+  },
+  {
+    "id": 13,
+    "name": "Fitness Tracker",
+    "price": 99.99,
+    "category": "Electronics",
+    "stock": 62,
+    "description": "Waterproof fitness tracker with heart rate monitor",
+    "status": "active"
+  },
+  {
+    "id": 14,
+    "name": "Bath Towel Set",
+    "price": 34.99,
+    "category": "Home & Kitchen",
+    "stock": 110,
+    "description": "Soft and absorbent cotton towel set",
+    "status": "active"
+  },
+  {
+    "id": 15,
+    "name": "Desk Organizer",
+    "price": 22.99,
+    "category": "Home & Office",
+    "stock": 75,
+    "description": "Multi-compartment desk organizer",
+    "status": "active"
+  },
+  {
+    "id": 16,
+    "name": "Blender 1000W",
+    "price": 89.99,
+    "category": "Home & Kitchen",
+    "stock": 44,
+    "description": "Powerful blender for smoothies and shakes",
+    "status": "active"
+  },
+  {
+    "id": 17,
+    "name": "Notebook Set",
+    "price": 15.99,
+    "category": "Stationery",
+    "stock": 180,
+    "description": "Set of 3 ruled notebooks with hardcover",
+    "status": "active"
+  },
+  {
+    "id": 18,
+    "name": "Wall Clock Modern",
+    "price": 39.99,
+    "category": "Home & Office",
+    "stock": 56,
+    "description": "Silent wall clock with modern design",
+    "status": "active"
+  },
+  {
+    "id": 19,
+    "name": "Tennis Racket",
+    "price": 119.99,
+    "category": "Sports",
+    "stock": 24,
+    "description": "Professional tennis racket with carbon frame",
+    "status": "active"
+  },
+  {
+    "id": 20,
+    "name": "Laptop Stand",
+    "price": 44.99,
+    "category": "Home & Office",
+    "stock": 68,
+    "description": "Adjustable aluminum laptop stand",
+    "status": "active"
+  },
+  {
+    "id": 21,
+    "name": "Air Purifier",
+    "price": 149.99,
+    "category": "Home & Kitchen",
+    "stock": 32,
+    "description": "HEPA air purifier for large rooms",
+    "status": "active"
+  },
+  {
+    "id": 22,
+    "name": "Gaming Keyboard",
+    "price": 79.99,
+    "category": "Electronics",
+    "stock": 48,
+    "description": "Mechanical gaming keyboard with RGB lighting",
+    "status": "active"
+  },
+  {
+    "id": 23,
+    "name": "Travel Pillow",
+    "price": 24.99,
+    "category": "Travel",
+    "stock": 92,
+    "description": "Memory foam travel pillow with carrying case",
+    "status": "active"
+  },
+  {
+    "id": 24,
+    "name": "Electric Kettle",
+    "price": 39.99,
+    "category": "Home & Kitchen",
+    "stock": 71,
+    "description": "Fast-boiling electric kettle with auto shut-off",
+    "status": "active"
+  },
+  {
+    "id": 25,
+    "name": "Dumbbells Set",
+    "price": 69.99,
+    "category": "Sports",
+    "stock": 36,
+    "description": "Adjustable dumbbells set 5-25 lbs",
+    "status": "active"
+  },
+  {
+    "id": 26,
+    "name": "Webcam HD",
+    "price": 59.99,
+    "category": "Electronics",
+    "stock": 54,
+    "description": "1080p HD webcam with built-in microphone",
+    "status": "active"
+  },
+  {
+    "id": 27,
+    "name": "Canvas Wall Art",
+    "price": 49.99,
+    "category": "Home Decor",
+    "stock": 64,
+    "description": "Modern abstract canvas wall art set",
+    "status": "active"
+  },
+  {
+    "id": 28,
+    "name": "Tool Kit 100 Pieces",
+    "price": 89.99,
+    "category": "Tools",
+    "stock": 42,
+    "description": "Comprehensive tool kit with carrying case",
+    "status": "active"
+  },
+  {
+    "id": 29,
+    "name": "Reading Light",
+    "price": 19.99,
+    "category": "Home & Office",
+    "stock": 115,
+    "description": "Clip-on LED reading light with adjustable brightness",
+    "status": "active"
+  },
+  {
+    "id": 30,
+    "name": "Camping Tent 4-Person",
+    "price": 159.99,
+    "category": "Outdoor",
+    "stock": 18,
+    "description": "Waterproof camping tent for 4 people",
+    "status": "active"
+  },
+  {
+    "id": 31,
+    "name": "Cookware Set",
+    "price": 129.99,
+    "category": "Home & Kitchen",
+    "stock": 28,
+    "description": "Non-stick cookware set with lids",
+    "status": "active"
+  },
+  {
+    "id": 32,
+    "name": "Smart Watch",
+    "price": 199.99,
+    "category": "Electronics",
+    "stock": 38,
+    "description": "Smart watch with fitness tracking and notifications",
+    "status": "active"
+  },
+  {
+    "id": 33,
+    "name": "Laundry Basket",
+    "price": 29.99,
+    "category": "Home & Kitchen",
+    "stock": 86,
+    "description": "Collapsible laundry basket with handles",
+    "status": "active"
+  },
+  {
+    "id": 34,
+    "name": "Bluetooth Speaker",
+    "price": 49.99,
+    "category": "Electronics",
+    "stock": 72,
+    "description": "Portable waterproof Bluetooth speaker",
+    "status": "active"
+  },
+  {
+    "id": 35,
+    "name": "Plant Pot Set",
+    "price": 34.99,
+    "category": "Home & Garden",
+    "stock": 94,
+    "description": "Ceramic plant pot set with drainage holes",
+    "status": "active"
+  },
+  {
+    "id": 36,
+    "name": "Gaming Mouse",
+    "price": 54.99,
+    "category": "Electronics",
+    "stock": 58,
+    "description": "Programmable gaming mouse with RGB lighting",
+    "status": "active"
+  },
+  {
+    "id": 37,
+    "name": "Picture Frame Set",
+    "price": 39.99,
+    "category": "Home Decor",
+    "stock": 102,
+    "description": "Set of 5 wooden picture frames",
+    "status": "active"
+  },
+  {
+    "id": 38,
+    "name": "Vacuum Cleaner",
+    "price": 179.99,
+    "category": "Home & Kitchen",
+    "stock": 22,
+    "description": "Cordless vacuum cleaner with HEPA filter",
+    "status": "active"
+  },
+  {
+    "id": 39,
+    "name": "Bike Lock",
+    "price": 29.99,
+    "category": "Sports",
+    "stock": 76,
+    "description": "Heavy-duty bike lock with keys",
+    "status": "active"
+  },
+  {
+    "id": 40,
+    "name": "Desk Chair Ergonomic",
+    "price": 249.99,
+    "category": "Home & Office",
+    "stock": 16,
+    "description": "Ergonomic office chair with lumbar support",
+    "status": "active"
+  }
+]

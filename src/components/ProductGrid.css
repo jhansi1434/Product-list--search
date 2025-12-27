@@ -1,0 +1,147 @@
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+.card-header {
+  padding: 16px;
+  background: #f8fafc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.product-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 8px 0;
+}
+
+.product-category {
+  display: inline-block;
+  padding: 4px 12px;
+  background: #e0f2fe;
+  color: #0369a1;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.product-description {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 12px 0;
+  min-height: 42px;
+}
+
+.product-price {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0ea5e9;
+  margin-top: 16px;
+}
+
+.card-footer {
+  padding: 16px;
+  background: #f8fafc;
+  display: flex;
+  gap: 8px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.card-footer .edit-btn,
+.card-footer .delete-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.card-footer .edit-btn {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.card-footer .edit-btn:hover {
+  background: #dbeafe;
+}
+
+.card-footer .delete-btn {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.card-footer .delete-btn:hover {
+  background: #fee2e2;
+}
+
+.stock-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.stock-badge.high {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.stock-badge.medium {
+  background: #fef3c7;
+  color: #a16207;
+}
+
+.stock-badge.low {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-badge.active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status-badge.inactive {
+  background: #f1f5f9;
+  color: #64748b;
+}
